@@ -1,3 +1,4 @@
+"use client";
 import { useState, useEffect, useCallback } from "react";
 
 // ── Firebase SDK (loaded via CDN in index.html; here we use the compat globals)
